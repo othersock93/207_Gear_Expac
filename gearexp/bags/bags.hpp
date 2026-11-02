@@ -286,8 +286,8 @@
 		displayName="JPC Backpanel, Sapper (AMC)";
 		model="\gearexp\bags\mesh\jpc_panel_2.p3d";
 		picture="\gearexp\bags\ui\sapbag_ca.paa";
-		maximumLoad=300;
-		mass=30;
+		maximumLoad=360;
+		mass=60;
 		hiddenSelections[]=
 		{
 			"gearasset3",
@@ -311,8 +311,8 @@
 		displayName="JPC Backpanel, Assaulter (AMC)";
 		model="\gearexp\bags\mesh\JPCPanel1.p3d";
 		picture="\gearexp\bags\ui\assbag_ca.paa";
-		maximumLoad=300;
-		mass=30;
+		maximumLoad=360;
+		mass=60;
 		hiddenSelections[]=
 		{
 			"neutralpack",
